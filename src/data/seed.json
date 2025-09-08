@@ -1,0 +1,31 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "w-101",
+          "title": "Risk Overview",
+          "text": "Random text for risk overview"
+        },
+        {
+          "id": "w-102",
+          "title": "Top Alerts",
+          "text": "Random text for alerts"
+        }
+      ]
+    },
+    {
+      "id": "cat-2",
+      "name": "Compliance Dashboard",
+      "widgets": [
+        {
+          "id": "w-201",
+          "title": "Policy Status",
+          "text": "Random text for policy status"
+        }
+      ]
+    }
+  ]
+}
